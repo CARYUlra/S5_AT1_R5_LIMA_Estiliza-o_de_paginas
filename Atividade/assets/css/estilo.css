@@ -1,0 +1,195 @@
+
+body {/* corpo do site, cor do fundo e letra*/
+    background-color: #000000;
+    color: #ffffff;
+    color-scheme: dark;
+}
+
+/* Cabeçalho e títulos */
+
+#cabecalho-principal {/*muda a cor do cabeçario, como quase tudo do codigo */
+    background-color: #0d1117;
+    border-color: #007BFF;
+}
+
+#cabecalho-principal h1 {
+    color: #38bdf8;
+}
+
+#cabecalho-principal p {
+    color: #ffffff;
+}
+
+hr {
+    background-color: #1e3a8a;
+    border-color: #1e3a8a;
+    color: #1e3a8a;
+}
+
+h2 {
+    color: #007BFF;
+}
+
+h3 {
+    color: #60a5fa;
+}
+
+/* a virgula faz com que as especificações sejam usadas em todas as class*/
+.lista-categorias,
+.lista-ranking,
+.glossario-tecnico {
+    background-color: #111111;
+    border-color: #1e3a8a;
+    color: #ffffff;
+}
+
+.sublista-categorias {
+    color: #e2e8f0;
+}
+
+.glossario-tecnico dt {
+    color: #60a5fa;
+}
+
+.glossario-tecnico dd {
+    color: #ffffff;
+}
+
+/* Tabelas */
+/* essa parte altera as cores intenas da tabelas, senão ficaria tudo branco*/
+.tabela-produtos,
+.tabela-suprimentos-pai,
+.tabela-fornecedores-filha {
+    background-color: #121212;
+    background-image: none;
+    color: #ffffff;
+    border-color: #007BFF;
+}
+
+.tabela-fornecedores-filha {
+    border-color: #38bdf8;
+}
+
+table tr {
+    background-color: transparent;
+}
+
+table font {
+    color: inherit;
+}
+
+caption {
+    color: #60a5fa;
+}
+
+.tabela-produtos thead th,
+.tabela-suprimentos-pai thead th {
+    background-color: #004085;
+    color: #ffffff;
+    border-color: #007BFF;
+}
+
+.tabela-fornecedores-filha thead th {
+    background-color: #0056b3;
+    color: #ffffff;
+    border-color: #38bdf8;
+}
+
+.tabela-produtos tbody td,
+.tabela-suprimentos-pai > tbody > tr > td,
+.tabela-fornecedores-filha tbody td {
+    background-color: #161616;
+    color: #ffffff;
+    border-color: #1e3a8a;
+}
+
+.tabela-produtos tbody tr:nth-child(even) td,
+.tabela-fornecedores-filha tbody tr:nth-child(even) td {
+    background-color: #1f1f1f;
+}
+
+.tabela-produtos tbody td.celula-categoria {
+    background-color: #0d1b2a;
+}
+
+.tabela-produtos tfoot td {
+    background-color: #0a192f;
+    color: #cbd5e1;
+    border-color: #1e3a8a;
+}
+
+/* Formulário */
+
+#secao-cadastro-cliente {
+    background-color: #111111;
+    border-color: #1e3a8a;
+    color: #ffffff;
+}
+
+.grupo-campos {
+    border-color: #0056b3;
+}
+
+.grupo-campos legend {
+    color: #38bdf8;
+}
+
+.campo-form label,
+.opcao-inline {
+    color: #ffffff;
+}
+
+.campo-form input[type="text"],
+.campo-form input[type="email"],
+.campo-form input[type="tel"],
+.campo-form input[type="date"],
+.campo-form select,
+.campo-form textarea {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    border-color: #1e3a8a;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    border-color: #38bdf8;
+}
+
+.campo-form input::placeholder,
+.campo-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.btn-limpar {
+    background-color: #334155;
+    color: #ffffff;
+    border-color: #475569;
+}
+
+.btn-limpar:hover {
+    background-color: #475569;
+}
+
+.btn-enviar {
+    background-color: #007BFF;
+    color: #ffffff;
+    border-color: #0056b3;
+}
+
+.btn-enviar:hover {
+    background-color: #0056b3;
+}
+
+.btn-enviar:active {
+    background-color: #004085;
+}
+
+/* Rodapé */
+
+#rodape-principal {
+    background-color: #0d1117;
+    color: #cbd5e1;
+    border-color: #007BFF;
+}
+
